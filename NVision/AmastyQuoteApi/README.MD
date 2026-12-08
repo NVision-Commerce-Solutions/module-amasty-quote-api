@@ -58,6 +58,8 @@ Example Body:
         }
     ]
 
+Request items are matched to the existing quote items on `id` (or `item_id`, as Business Central sends it), and otherwise on `external_id`. Matched items are updated; quote items without a match are deleted; request items without a match are added by `sku`.
+
 ## More information
 Administrated by: NVision Commerce Solutions
 
